@@ -1,0 +1,9 @@
+{
+  "name": "the-8th-sin",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test && node --check extension/content.js && node --check extension/background.js"
+  }
+}
