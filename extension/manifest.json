@@ -1,0 +1,11 @@
+{
+  "manifest_version": 3,
+  "name": "The 8th Sin",
+  "version": "0.1.0",
+  "description": "Turns scrolling on the X home feed into a tally of screenfuls.",
+  "permissions": ["storage"],
+  "background": {"service_worker": "background.js", "type": "module"},
+  "content_scripts": [
+    {"matches": ["https://x.com/*"], "js": ["content.js"], "run_at": "document_idle"}
+  ]
+}
